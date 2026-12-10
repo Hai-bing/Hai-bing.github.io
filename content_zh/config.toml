@@ -1,0 +1,46 @@
+[site]
+title = "王海斌"
+description = "王海斌的个人主页 —— 华东理工大学自动化专业本科生。"
+last_updated = "2026年12月8日"
+
+[author]
+name = "王海斌"
+title = "自动化专业本科生"
+institution = "华东理工大学"
+
+[social]
+location = "上海市浦东新区"
+location_details = [
+  "华东理工大学 · 自动化专业",
+  "中国 · 上海市浦东新区"
+]
+
+[[navigation]]
+title = "关于我"
+type = "page"
+target = "about"
+href = "/"
+
+[[navigation]]
+title = "项目经历"
+type = "page"
+target = "projects"
+href = "/projects"
+
+[[navigation]]
+title = "荣誉奖项"
+type = "page"
+target = "awards"
+href = "/awards"
+
+[[navigation]]
+title = "校园实践"
+type = "page"
+target = "activities"
+href = "/activities"
+
+[[navigation]]
+title = "个人简历"
+type = "page"
+target = "cv"
+href = "/cv"

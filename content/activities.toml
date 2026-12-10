@@ -1,0 +1,28 @@
+type = "card"
+title = "Campus Activities"
+description = "Student leadership, inter-university exchange, and performing arts."
+
+[[items]]
+title = "Student Leadership & Organizational Coordination"
+subtitle = "Youth League Branch Secretary · Academic & Innovation Dept. · University Youth Volunteers Association"
+date = "2024–Present"
+content = """
+Served across multiple student leadership roles at East China University of Science and Technology:
+
+- Proficient with Microsoft Office tools and survey/data mini-programs, collecting and analyzing **over 100 forms and datasets**.
+- Coordinated and organized **more than 10 campus lectures and academic events**.
+- Represented **East China University of Science and Technology** in an inter-university exchange visit to **East China University of Political Science and Law (ECUPL)**.
+"""
+tags = ["Leadership", "Event Organization", "Data Management", "Inter-University Exchange"]
+
+[[items]]
+title = "University Art Troupe — Piano, Wind Instruments & Composition"
+subtitle = "ECUST Art Troupe Member"
+date = "2024–Present"
+content = """
+Active performer and music arranger in the ECUST University Art Troupe:
+
+- Skilled in **piano** and **multiple wind instruments**, performing in **over 10 university- and municipal-level concerts and competitions**.
+- Experienced with **MuseScore** for music transcription, arrangement, and original composition.
+"""
+tags = ["Piano", "Wind Instruments", "MuseScore", "Performing Arts"]

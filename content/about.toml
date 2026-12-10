@@ -1,0 +1,22 @@
+type = "about"
+title = "About"
+
+[profile]
+research_interests = [
+  "Embedded Systems & Automatic Control",
+  "PID & LQR Control Algorithms",
+  "AI-Driven 3D Generation & Web Dev",
+  "Intelligent Hardware & Robotics"
+]
+
+[[sections]]
+id = "about"
+type = "markdown"
+source = "bio.md"
+title = "About Me"
+
+[[sections]]
+id = "news"
+type = "list"
+title = "Highlights & News"
+source = "news.toml"

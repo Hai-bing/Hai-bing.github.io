@@ -1,0 +1,75 @@
+[site]
+title = "Haibin Wang"
+description = "Personal website of Haibin Wang, Undergraduate in Automation at East China University of Science and Technology (ECUST)."
+favicon = "/favicon.svg"
+last_updated = "December 8, 2026"
+
+[author]
+name = "Haibin Wang"
+title = "B.Eng. Student in Automation"
+institution = "East China University of Science and Technology"
+avatar = "/bio.jpg"
+
+[social]
+# Contact information (leave blank or delete to hide)
+email = "19822786762@163.com"
+location = "Pudong New Area, Shanghai, China"
+location_url = "https://maps.google.com/?q=East+China+University+of+Science+and+Technology+Shanghai"
+location_details = [
+  "East China University of Science and Technology,",
+  "Pudong New Area, Shanghai, China"
+]
+github = "https://github.com/Hai-bing"
+# Uncomment and fill in more links whenever ready:
+# google_scholar = "https://scholar.google.com"
+# linkedin = "https://linkedin.com/in/your-username"
+
+[features]
+# Show a like button on the about page
+enable_likes = true
+
+# Display all subpages on a single page
+enable_one_page_mode = false
+
+[i18n]
+enabled = true
+locales = ["zh", "en"]
+default_locale = "zh"
+mode = "auto"
+fixed_locale = "zh"
+persist = true
+switcher = true
+
+[i18n.labels]
+zh = "中文"
+en = "English"
+
+[[navigation]]
+title = "About"
+type = "page"
+target = "about"
+href = "/"
+
+[[navigation]]
+title = "Projects"
+type = "page"
+target = "projects"
+href = "/projects"
+
+[[navigation]]
+title = "Awards"
+type = "page"
+target = "awards"
+href = "/awards"
+
+[[navigation]]
+title = "Activities"
+type = "page"
+target = "activities"
+href = "/activities"
+
+[[navigation]]
+title = "CV"
+type = "page"
+target = "cv"
+href = "/cv"

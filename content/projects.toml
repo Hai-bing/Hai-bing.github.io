@@ -1,0 +1,27 @@
+type = "card"
+title = "Projects"
+description = "Selected engineering, embedded control, and AI web development projects."
+
+[[items]]
+title = "Autonomous Line-Following Vehicle with Dynamic Ball Balancing"
+subtitle = "National Undergraduate Electronics Design Contest (Shanghai Division Second Prize)"
+date = "2025–2026"
+content = """
+Designed and built a dual-microcontroller intelligent vehicle capable of stable line tracking while balancing a moving ball in real time:
+
+- **Primary Controller (`MSPM0G3507`):** Integrated motor drivers, OLED display, grayscale line-tracking sensors, gyroscope, and stepper motors; implemented **PID control** for responsive and accurate path tracking.
+- **Secondary Controller (`STM32F103C8T6`):** Engineered dynamic ball balancing during vehicle motion using **LQR (Linear Quadratic Regulator) + Feedforward Control**.
+"""
+tags = ["MSPM0G3507", "STM32F103C8T6", "PID Control", "LQR + Feedforward", "Embedded Systems"]
+
+[[items]]
+title = "Text-Guided 3D Generation Web Application Based on TripoSR"
+subtitle = "Shanghai Municipal Innovation & Entrepreneurship Training Program"
+date = "2025"
+content = """
+Developed an end-to-end local web platform for text-guided 3D model generation and interactive online preview using **TripoSR**:
+
+- **Decoupled Frontend-Backend Architecture:** Built an interactive frontend supporting text prompt input and real-time 3D model visualization.
+- **Python Inference Backend:** Implemented a Python web service invoking the TripoSR inference pipeline to automatically generate **OBJ** 3D meshes from text and return them for instant online rendering.
+"""
+tags = ["TripoSR", "3D Generation", "Python", "Frontend-Backend Separation", "OBJ Visualization"]

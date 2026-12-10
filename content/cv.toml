@@ -1,0 +1,4 @@
+type = "text"
+title = "Curriculum Vitae"
+description = "Education, projects, honors, campus activities, and skills."
+source = "cv.md"

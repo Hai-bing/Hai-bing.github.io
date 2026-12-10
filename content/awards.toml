@@ -1,0 +1,49 @@
+type = "card"
+title = "Awards & Honors"
+description = "Competition awards, scholarships, honorary titles, and certifications."
+
+[[items]]
+title = "Second Prize, Shanghai Division — National Undergraduate Electronics Design Contest"
+subtitle = "National Undergraduate Electronics Design Contest Committee"
+date = "2025–2026"
+content = "Awarded for the dual-MCU autonomous line-following vehicle with LQR + feedforward ball balancing."
+tags = ["Competition", "Embedded Systems", "Control"]
+
+[[items]]
+title = "Shanghai Municipal Scholarship"
+subtitle = "Shanghai Municipal Education Commission"
+date = "2024–2025"
+content = "Prestigious municipal scholarship recognizing outstanding academic performance and all-round development."
+tags = ["Scholarship", "Municipal Level"]
+
+[[items]]
+title = "ECUST First-Class Scholarship"
+subtitle = "East China University of Science and Technology"
+date = "2024–2025"
+content = "Awarded for top academic excellence in the Automation undergraduate program."
+tags = ["Scholarship", "Academic Excellence"]
+
+[[items]]
+title = "ECUST Social Work Award (Class B)"
+subtitle = "East China University of Science and Technology"
+date = "2024–2025"
+content = "Recognized for dedicated service in student leadership and campus organizations."
+tags = ["Leadership", "Student Service"]
+
+[[items]]
+title = "Outstanding Student, Outstanding Youth League Member & Cadre"
+subtitle = "East China University of Science and Technology"
+date = "2024–2025"
+content = "Triple honorary recognition for academic achievement, civic engagement, and student leadership."
+tags = ["Honorary Title"]
+
+[[items]]
+title = "Language & Computing Certifications"
+subtitle = "National Examinations"
+date = "2024–2026"
+content = """
+- **CET-4:** 573
+- **CET-6:** 500+
+- **National Computer Rank Examination (NCRE) Level 2 — C Language:** Excellent
+"""
+tags = ["CET-4: 573", "CET-6: 500+", "NCRE Level 2 C (Excellent)"]

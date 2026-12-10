@@ -1,0 +1,22 @@
+type = "about"
+title = "关于我"
+
+[profile]
+research_interests = [
+  "嵌入式系统与自动控制",
+  "PID / LQR 控制算法",
+  "AI 驱动 3D 生成与全栈开发",
+  "智能硬件与机器人"
+]
+
+[[sections]]
+id = "about"
+type = "markdown"
+source = "bio.md"
+title = "关于我"
+
+[[sections]]
+id = "news"
+type = "list"
+title = "近期动态"
+source = "news.toml"
