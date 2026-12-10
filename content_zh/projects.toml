@@ -15,13 +15,14 @@ content = """
 tags = ["MSPM0G3507", "STM32F103C8T6", "PID 控制", "LQR + 前馈控制", "嵌入式系统"]
 
 [[items]]
-title = "上海市级大创项目 —— 基于 TripoSR 的文本引导 3D 生成网页开发"
+title = "上海市级大创项目 —— 3D Maker 本地文本引导 3D 生成平台（ComfyUI + Hunyuan3D 2.0）"
 subtitle = "上海市大学生创新创业训练计划项目"
-date = "2025"
+date = "2025–2026"
 content = """
-基于 **TripoSR** 模型开展文本引导 3D 生成网页开发，打通本地从文本输入到三维模型生成与展示的一体化流程：
+构建了一套全离线、本地部署的文本到三维模型生成与交互预览网页平台（开源仓库：[Hai-bing/3d_maker](https://github.com/Hai-bing/3d_maker)）：
 
-- **前后端分离架构**：前端负责用户交互界面设计，支持文本提示词输入与三维模型结果的可视化展示。
-- **Python 模型推理后端**：后端基于 Python 框架封装并调用模型推理接口，自动完成文本到 **OBJ 格式** 三维模型的生成，并返回前端进行在线预览。
+- **离线中英翻译与 SDXL 文生图管线**：设计本地词典 + CPU 端 `Helsinki-NLP/opus-mt-zh-en` 两级离线翻译方案，无需外部 API；对接本地 **ComfyUI + SDXL**（`1024×1024`），结合主体/修饰双输入权重控制与动态负向提示词生成高质量参考图。
+- **Hunyuan3D 2.0 重建与 8GB 显存调度**：接入 **Hunyuan3D 2.0**（`tencent/Hunyuan3D-2mini`，FP16 精度），整合 `rembg` 去背景、流匹配网格生成与可选纹理绘制；**Flask** 后端在启动独立 3D 推理子进程前自动调用 ComfyUI `/free` 接口释放显存，保障 8GB 显存显卡稳定运行。
+- **多格式导出与在线交互预览**：前端基于 **Three.js**（`OrbitControls`、`GLTFLoader`、`OBJLoader`）实现三维模型旋转缩放预览，并同步导出 **GLB**（展示/带纹理）与 **STL**（面向 3D 打印切片）文件。
 """
-tags = ["TripoSR", "文本生成 3D", "Python", "前后端分离", "OBJ 在线预览"]
+tags = ["Hunyuan3D 2.0", "ComfyUI / SDXL", "Flask", "Three.js", "GLB / STL", "8GB 显存优化"]

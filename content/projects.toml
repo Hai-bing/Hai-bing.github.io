@@ -15,13 +15,14 @@ Designed and built a dual-microcontroller intelligent vehicle capable of stable 
 tags = ["MSPM0G3507", "STM32F103C8T6", "PID Control", "LQR + Feedforward", "Embedded Systems"]
 
 [[items]]
-title = "Text-Guided 3D Generation Web Application Based on TripoSR"
+title = "3D Maker — Local Text-Guided 3D Generation Web Platform (ComfyUI + Hunyuan3D 2.0)"
 subtitle = "Shanghai Municipal Innovation & Entrepreneurship Training Program"
-date = "2025"
+date = "2025–2026"
 content = """
-Developed an end-to-end local web platform for text-guided 3D model generation and interactive online preview using **TripoSR**:
+Developed an end-to-end, fully offline local text-to-3D generation and interactive visualization web platform ([GitHub: Hai-bing/3d_maker](https://github.com/Hai-bing/3d_maker)):
 
-- **Decoupled Frontend-Backend Architecture:** Built an interactive frontend supporting text prompt input and real-time 3D model visualization.
-- **Python Inference Backend:** Implemented a Python web service invoking the TripoSR inference pipeline to automatically generate **OBJ** 3D meshes from text and return them for instant online rendering.
+- **Offline Bilingual Prompting & SDXL Image Synthesis:** Built a two-tier offline Chinese-to-English translator (local dictionary + CPU `Helsinki-NLP/opus-mt-zh-en`), connected to local **ComfyUI + SDXL** (`1024×1024`) with weighted dual-input prompting (`subject` + `adjective`) and dynamic negative prompt adaptation.
+- **Hunyuan3D 2.0 Reconstruction & 8GB VRAM Optimization:** Integrated **Hunyuan3D 2.0** (`tencent/Hunyuan3D-2mini`, FP16) with `rembg` background removal, flow-matching shape generation, and optional texture painting. The **Flask** backend automatically calls ComfyUI `/free` to release GPU memory before launching an isolated 3D inference subprocess, ensuring stable execution on 8GB VRAM GPUs.
+- **Interactive Preview & Multi-Format Export:** Built a **Three.js** (`OrbitControls`, `GLTFLoader`, `OBJLoader`) web interface supporting interactive 3D rotation/zoom preview and exporting both **GLB** (textured display) and **STL** (3D-printing-ready geometry) models.
 """
-tags = ["TripoSR", "3D Generation", "Python", "Frontend-Backend Separation", "OBJ Visualization"]
+tags = ["Hunyuan3D 2.0", "ComfyUI / SDXL", "Flask", "Three.js", "GLB / STL", "8GB VRAM Optimization"]

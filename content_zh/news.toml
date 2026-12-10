@@ -3,8 +3,8 @@ date = "2025-26"
 content = "荣获 2025–2026 全国大学生电子设计竞赛上海赛区二等奖（车载平衡球小车循迹项目）。"
 
 [[news]]
-date = "2025"
-content = "参与上海市级大学生创新创业训练计划项目，完成基于 TripoSR 的文本引导 3D 生成前后端分离网页开发。"
+date = "2025-26"
+content = "将上海市级大创项目 3d_maker 升级为全本地化 ComfyUI（SDXL）+ Hunyuan3D 2.0 文本生成 3D 平台，支持 GLB / STL 导出与 Three.js 在线交互预览。"
 
 [[news]]
 date = "2024-25"

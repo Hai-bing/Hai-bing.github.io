@@ -3,8 +3,8 @@ date = "2025-26"
 content = "Won Second Prize (Shanghai Division) in the National Undergraduate Electronics Design Contest with our dual-MCU line-following ball-balancing vehicle."
 
 [[news]]
-date = "2025"
-content = "Developed a TripoSR-based text-to-3D web application under the Shanghai Municipal Innovation & Entrepreneurship Training Program."
+date = "2025-26"
+content = "Upgraded our Shanghai Municipal Innovation & Entrepreneurship 3D generation web platform (3d_maker) to a fully local ComfyUI (SDXL) + Hunyuan3D 2.0 pipeline with GLB/STL export and Three.js preview."
 
 [[news]]
 date = "2024-25"

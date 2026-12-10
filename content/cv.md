@@ -20,10 +20,10 @@
 - Developed the main controller on **MSPM0G3507**, integrating motor drivers, OLED display, grayscale sensors, gyroscope, and stepper motors, and applied **PID control** for accurate line tracking.
 - Developed the secondary controller on **STM32F103C8T6**, implementing **LQR + feedforward control** to maintain dynamic ball balance while the vehicle is in motion.
 
-### Shanghai Municipal Innovation & Entrepreneurship Project — Text-Guided 3D Generation Web Application Based on TripoSR
-*2025*
-- Built a local end-to-end text-to-3D generation and visualization web application powered by **TripoSR**.
-- Adopted a decoupled frontend-backend architecture: the frontend provides text input and interactive 3D visualization, while the Python backend invokes the inference pipeline to generate **OBJ** 3D models and return them for online preview.
+### Shanghai Municipal Innovation & Entrepreneurship Project — 3D Maker: Local Text-Guided 3D Generation Web Platform (ComfyUI + Hunyuan3D 2.0)
+*2025 – 2026* · [GitHub: Hai-bing/3d_maker](https://github.com/Hai-bing/3d_maker)
+- Built a fully offline text-to-3D generation pipeline combining local Chinese-to-English translation (dictionary + CPU `opus-mt-zh-en`), **ComfyUI + SDXL** (`1024×1024`) image synthesis, and **Hunyuan3D 2.0** (`tencent/Hunyuan3D-2mini`) image-to-3D reconstruction with `rembg` and optional texture painting.
+- Engineered a **Flask** backend with automatic GPU VRAM handoff (invoking ComfyUI `/free` before spawning the isolated 3D subprocess for 8GB VRAM stability) and a **Three.js** frontend supporting interactive preview and **GLB / STL** model export.
 
 ## Honors & Certifications
 
@@ -42,6 +42,6 @@
 ## Skills & Self-Evaluation
 
 - **Embedded & Control:** MSPM0G3507, STM32F103C8T6, C, PID Control, LQR + Feedforward Control, Sensors & Peripherals
-- **Software & AI:** Python, Frontend-Backend Web Development, TripoSR 3D Generation
+- **Software & AI:** Python, Flask, Three.js, ComfyUI / SDXL, Hunyuan3D 2.0, PyTorch, Offline NLP Translation
 - **Tools & Languages:** Microsoft Office, MuseScore, English (CET-4: 573, CET-6: 500+)
 - **Self-Evaluation:** Passionate about learning new technologies and embracing frontier challenges; strong logical thinking and problem-solving ability; resilient under pressure and adaptable to fast-paced working environments.
