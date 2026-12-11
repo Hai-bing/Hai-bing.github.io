@@ -1,4 +1,8 @@
 [[news]]
+date = "2026"
+content = "完成并开源 2026 工创赛智能救援机器人项目（smart-rescue-robot-2026），整合 STM32F407 + RT-Thread + LVGL 自主控制固件、MaixCAM YOLOv5 边缘视觉识别与 OpenCV 相机标定工具链。"
+
+[[news]]
 date = "2025-26"
 content = "荣获 2025–2026 全国大学生电子设计竞赛上海赛区二等奖（车载平衡球小车循迹项目）。"
 

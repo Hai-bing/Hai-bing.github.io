@@ -1,4 +1,8 @@
 [[news]]
+date = "2026"
+content = "Completed and open-sourced our 2026 Engineering Competition Intelligent Rescue Robot (smart-rescue-robot-2026), integrating STM32F407 + RT-Thread + LVGL autonomous control, MaixCAM YOLOv5 edge vision, and OpenCV camera calibration."
+
+[[news]]
 date = "2025-26"
 content = "Won Second Prize (Shanghai Division) in the National Undergraduate Electronics Design Contest with our dual-MCU line-following ball-balancing vehicle."
 

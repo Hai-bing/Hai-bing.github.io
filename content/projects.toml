@@ -1,6 +1,19 @@
 type = "card"
 title = "Projects"
-description = "Selected engineering, embedded control, and AI web development projects."
+description = "Selected robotics, embedded control, edge vision, and AI web development projects."
+
+[[items]]
+title = "Smart Rescue Robot 2026 — Autonomous Embedded Control & Edge Vision System"
+subtitle = "2026 China Collegiate Engineering Practice & Innovation Competition (Intelligent Rescue Track)"
+date = "2026"
+content = """
+Engineered a complete autonomous rescue robot spanning real-time STM32 firmware, edge AI vision, and camera calibration tooling ([GitHub: Hai-bing/smart-rescue-robot-2026](https://github.com/Hai-bing/smart-rescue-robot-2026)):
+
+- **STM32F407 + RT-Thread Main Firmware & Motion Control:** Built on **RT-Thread RTOS** and **LVGL v8** touchscreen debug UI with a 2WD differential chassis (`16384-CPR` hub motors), an independent 3rd-wheel unstuck drive, SCS bus servos (collection frame & camera pitch gimbal), and a thermally regulated `100 Hz` AHRS IMU with wheel-slip estimation. Implemented a 28-stage non-blocking autonomous state machine supporting Red/Blue team switching, visual servoing, blind-coast frame capture, top-down capture verification, safety-zone delivery, and active stall probing & recovery.
+- **MaixCAM Edge Vision & TinyFrame Protocol:** Deployed quantized 6-class **YOLOv5** (`60 fps`) on **Sipeed MaixCAM** (`MaixPy`) to detect safety zones and rescue balls with zone filtering, cross-frame EMA smoothing, sticky target locking, on-screen exposure/gain tuning, and `50 Hz` **TinyFrame (`CRC16`)** UART telemetry to the MCU.
+- **Camera Calibration Pipeline & Dataset:** Built an independent lossless PNG capture app and PC-side **OpenCV** 9×6 checkerboard calibration & validation pipeline (with unit tests), alongside 500+ annotated arena detection and calibration images.
+"""
+tags = ["STM32F407", "RT-Thread", "LVGL", "MaixCAM / YOLOv5", "TinyFrame", "Autonomous FSM", "OpenCV Calibration"]
 
 [[items]]
 title = "Autonomous Line-Following Vehicle with Dynamic Ball Balancing"
