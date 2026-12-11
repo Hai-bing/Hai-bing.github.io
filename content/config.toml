@@ -67,9 +67,3 @@ title = "Activities"
 type = "page"
 target = "activities"
 href = "/activities"
-
-[[navigation]]
-title = "CV"
-type = "page"
-target = "cv"
-href = "/cv"

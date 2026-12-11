@@ -38,9 +38,3 @@ title = "校园实践"
 type = "page"
 target = "activities"
 href = "/activities"
-
-[[navigation]]
-title = "个人简历"
-type = "page"
-target = "cv"
-href = "/cv"
