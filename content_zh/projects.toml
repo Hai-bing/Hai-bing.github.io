@@ -6,6 +6,7 @@ description = "代表性智能机器人、嵌入式控制、边缘视觉与 AI �
 title = "2026 工创赛智能救援机器人 —— 自主控制与边缘视觉系统"
 subtitle = "2026 年中国大学生工程实践与创新能力大赛 · 智能救援赛项"
 date = "2026"
+link = "https://github.com/Hai-bing/smart-rescue-robot-2026"
 content = """
 面向工创赛智能救援赛项，独立重构并整合了主控固件、边缘视觉识别与相机标定全链路工程体系（开源仓库：[Hai-bing/smart-rescue-robot-2026](https://github.com/Hai-bing/smart-rescue-robot-2026)）：
 
@@ -31,6 +32,7 @@ tags = ["MSPM0G3507", "STM32F103C8T6", "PID 控制", "LQR + 前馈控制", "嵌�
 title = "上海市级大创项目 —— 3D Maker 本地文本引导 3D 生成平台（ComfyUI + Hunyuan3D 2.0）"
 subtitle = "上海市大学生创新创业训练计划项目"
 date = "2025–2026"
+link = "https://github.com/Hai-bing/3d_maker"
 content = """
 构建了一套全离线、本地部署的文本到三维模型生成与交互预览网页平台（开源仓库：[Hai-bing/3d_maker](https://github.com/Hai-bing/3d_maker)）：
 

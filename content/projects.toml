@@ -6,6 +6,7 @@ description = "Selected robotics, embedded control, edge vision, and AI web deve
 title = "Smart Rescue Robot 2026 — Autonomous Embedded Control & Edge Vision System"
 subtitle = "2026 China Collegiate Engineering Practice & Innovation Competition (Intelligent Rescue Track)"
 date = "2026"
+link = "https://github.com/Hai-bing/smart-rescue-robot-2026"
 content = """
 Engineered a complete autonomous rescue robot spanning real-time STM32 firmware, edge AI vision, and camera calibration tooling ([GitHub: Hai-bing/smart-rescue-robot-2026](https://github.com/Hai-bing/smart-rescue-robot-2026)):
 
@@ -31,6 +32,7 @@ tags = ["MSPM0G3507", "STM32F103C8T6", "PID Control", "LQR + Feedforward", "Embe
 title = "3D Maker — Local Text-Guided 3D Generation Web Platform (ComfyUI + Hunyuan3D 2.0)"
 subtitle = "Shanghai Municipal Innovation & Entrepreneurship Training Program"
 date = "2025–2026"
+link = "https://github.com/Hai-bing/3d_maker"
 content = """
 Developed an end-to-end, fully offline local text-to-3D generation and interactive visualization web platform ([GitHub: Hai-bing/3d_maker](https://github.com/Hai-bing/3d_maker)):
 

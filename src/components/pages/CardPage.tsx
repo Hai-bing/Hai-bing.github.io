@@ -2,6 +2,7 @@
 
 import { motion } from 'framer-motion';
 import ReactMarkdown from 'react-markdown';
+import { ArrowUpRight } from 'lucide-react';
 import { CardPageConfig } from '@/types/page';
 
 const markdownComponents = {
@@ -54,12 +55,30 @@ export default function CardPage({ config, embedded = false }: { config: CardPag
                         initial={{ opacity: 0, y: 20 }}
                         animate={{ opacity: 1, y: 0 }}
                         transition={{ duration: 0.4, delay: 0.1 * index }}
-                        className={`bg-white dark:bg-neutral-900 ${embedded ? "p-4" : "p-6"} rounded-xl shadow-sm border border-neutral-200 dark:border-neutral-800 hover:shadow-lg transition-all duration-200 hover:scale-[1.01]`}
+                        onClick={item.link ? (e) => {
+                            if ((e.target as HTMLElement).closest('a, button')) return;
+                            window.open(item.link, '_blank', 'noopener,noreferrer');
+                        } : undefined}
+                        className={`bg-white dark:bg-neutral-900 ${embedded ? "p-4" : "p-6"} rounded-xl shadow-sm border border-neutral-200 dark:border-neutral-800 hover:shadow-lg transition-all duration-200 hover:scale-[1.01] ${item.link ? "group cursor-pointer hover:border-accent/50" : ""}`}
                     >
-                        <div className="flex justify-between items-start mb-2">
-                            <h3 className={`${embedded ? "text-lg" : "text-xl"} font-semibold text-primary`}>{item.title}</h3>
+                        <div className="flex justify-between items-start gap-3 mb-2">
+                            <h3 className={`${embedded ? "text-lg" : "text-xl"} font-semibold text-primary`}>
+                                {item.link ? (
+                                    <a
+                                        href={item.link}
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        className="inline-flex items-center gap-1.5 group-hover:text-accent transition-colors duration-200"
+                                    >
+                                        <span>{item.title}</span>
+                                        <ArrowUpRight className="h-4 w-4 shrink-0 text-neutral-400 group-hover:text-accent group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all duration-200" />
+                                    </a>
+                                ) : (
+                                    item.title
+                                )}
+                            </h3>
                             {item.date && (
-                                <span className="text-sm text-neutral-500 font-medium bg-neutral-100 dark:bg-neutral-800 px-2 py-1 rounded">
+                                <span className="text-sm text-neutral-500 font-medium bg-neutral-100 dark:bg-neutral-800 px-2 py-1 rounded shrink-0">
                                     {item.date}
                                 </span>
                             )}
