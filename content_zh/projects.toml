@@ -20,10 +20,11 @@ tags = ["STM32F407", "RT-Thread", "LVGL", "MaixCAM / YOLOv5", "TinyFrame", "自�
 title = "全国大学生电子设计竞赛 —— 车载平衡球小车循迹"
 subtitle = "全国大学生电子设计竞赛上海赛区二等奖"
 date = "2025–2026"
+link = "https://github.com/Hai-bing/nuedc-ball-balancing-car"
 content = """
-设计并实现了具备双主控协同架构的智能循迹与动态平衡球小车系统：
+设计并实现了具备双主控协同架构的智能循迹与动态平衡球小车系统（开源仓库：[Hai-bing/nuedc-ball-balancing-car](https://github.com/Hai-bing/nuedc-ball-balancing-car)）：
 
-- **主控循迹系统（`MSPM0G3507`）**：搭配电机驱动、OLED 显示屏、灰度传感器、陀螺仪、步进电机等外设，采用 **PID 控制算法** 实现小车高精度自主循迹。
+- **主控循迹系统（`MSPM0G3507`）**：搭配 TB6612 电机驱动、编码器、OLED 显示屏、8 路灰度传感器、IMU 陀螺仪、步进电机及 MaixCAM 视觉辅助，采用**多环 PID 控制**（增量式双轮速度环 PID、灰度转向环 PD 与丢线 Yaw 姿态环 PID）实现高精度自主循迹。
 - **副控球平衡系统（`STM32F103C8T6`）**：利用 **LQR 算法 + 前馈控制**，有效克服小车加减速扰动，实现行进过程中的实时动态球平衡。
 """
 tags = ["MSPM0G3507", "STM32F103C8T6", "PID 控制", "LQR + 前馈控制", "嵌入式系统"]

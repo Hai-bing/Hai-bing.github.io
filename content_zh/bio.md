@@ -4,6 +4,6 @@
 
 ### 核心方向
 
-- **智能机器人、嵌入式控制与边缘视觉**：开发自主竞赛机器人与实时运动控制系统，涵盖基于 `STM32F407` + **RT-Thread** + **MaixCAM（YOLOv5）** 的 2026 工创赛智能救援机器人（[smart-rescue-robot-2026](https://github.com/Hai-bing/smart-rescue-robot-2026)，含 28 阶段非阻塞自主状态机与卡死主动脱困），以及 `MSPM0G3507` + `STM32F103C8T6` 双主控 **PID / LQR 与前馈控制**平台。
+- **智能机器人、嵌入式控制与边缘视觉**：开发自主竞赛机器人与实时运动控制系统，涵盖基于 `STM32F407` + **RT-Thread** + **MaixCAM（YOLOv5）** 的 2026 工创赛智能救援机器人（[smart-rescue-robot-2026](https://github.com/Hai-bing/smart-rescue-robot-2026)，含 28 阶段非阻塞自主状态机与卡死主动脱困），以及 `MSPM0G3507` + `STM32F103C8T6` 双主控 **PID / LQR 与前馈控制**车载平衡球循迹小车（[nuedc-ball-balancing-car](https://github.com/Hai-bing/nuedc-ball-balancing-car)）。
 - **AI 应用与全栈网页开发**：开发本地化文本引导 3D 生成平台（[3d_maker](https://github.com/Hai-bing/3d_maker)），基于 **ComfyUI（SDXL）+ Hunyuan3D 2.0** 构建离线中英翻译、8GB 显存调度、Flask 推理后端与 Three.js 三维模型在线预览全流程。
 - **校园实践与艺术特长**：积极投身团学与志愿服务工作，同时作为校艺术团成员擅长钢琴、管乐演奏及乐谱编排。

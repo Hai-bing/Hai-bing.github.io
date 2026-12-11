@@ -20,10 +20,11 @@ tags = ["STM32F407", "RT-Thread", "LVGL", "MaixCAM / YOLOv5", "TinyFrame", "Auto
 title = "Autonomous Line-Following Vehicle with Dynamic Ball Balancing"
 subtitle = "National Undergraduate Electronics Design Contest (Shanghai Division Second Prize)"
 date = "2025–2026"
+link = "https://github.com/Hai-bing/nuedc-ball-balancing-car"
 content = """
-Designed and built a dual-microcontroller intelligent vehicle capable of stable line tracking while balancing a moving ball in real time:
+Designed and built a dual-microcontroller intelligent vehicle capable of stable line tracking while balancing a moving ball in real time ([GitHub: Hai-bing/nuedc-ball-balancing-car](https://github.com/Hai-bing/nuedc-ball-balancing-car)):
 
-- **Primary Controller (`MSPM0G3507`):** Integrated motor drivers, OLED display, grayscale line-tracking sensors, gyroscope, and stepper motors; implemented **PID control** for responsive and accurate path tracking.
+- **Primary Controller (`MSPM0G3507`):** Integrated TB6612 motor drivers, encoders, OLED display, 8-channel grayscale line-tracking sensors, IMU/gyroscope, stepper motors, and MaixCAM visual assistance; implemented multi-loop **PID control** (incremental wheel speed PID, grayscale steering PD, and yaw attitude PID for line-loss recovery).
 - **Secondary Controller (`STM32F103C8T6`):** Engineered dynamic ball balancing during vehicle motion using **LQR (Linear Quadratic Regulator) + Feedforward Control**.
 """
 tags = ["MSPM0G3507", "STM32F103C8T6", "PID Control", "LQR + Feedforward", "Embedded Systems"]
